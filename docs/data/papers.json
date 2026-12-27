@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-26T08:55:28.464240Z",
+  "last_updated": "2026-12-27T09:16:05.577399Z",
   "total_papers": 500,
-  "new_today": 6,
+  "new_today": 2,
   "categories": [
     "离子插层",
     "二维材料热导",
@@ -10,6 +10,60 @@
     "原子力显微镜与表征"
   ],
   "papers": [
+    {
+      "id": "openalex_W7254472578",
+      "title": "Effects of Dry and Wet Ball-Milling Assisted Solid-State Synthesis on the Structural, Morphological, and Electrochemical Properties of LiNi0.92Co0.04Mn0.04O2 Cathodes",
+      "summary": "This study investigated the effects of dry and ethanol-assisted wet ball milling on the crystal structure, particle morphology, and electrochemical performance of LiNi0.92Co0.04Mn0.04O2 (NCM92) cathodes. Both materials were synthesized by mixing the NCM92 hydroxide precursor with LiOH·H2O at a Li-to-transition-metal molar ratio of 1.05:1 (5 mol% lithium excess), followed by calcination at 745 °C for 15 h under flowing oxygen. X-ray diffraction confirmed the formation of a layered structure in both samples, with the dry-milled NCM92 exhibiting a higher I(003)/I(104) intensity ratio (1.6) than the wet-milled counterpart (1.1). Scanning electron microscopy revealed rough, granular secondary-particle surfaces in the dry-milled material, whereas the wet-milled sample exhibited more regular spherical contours with finer, elongated surface features. Electrochemical measurements demonstrated that the dry-milled NCM92 delivered a higher initial discharge capacity of approximately 187 mAh g−1, compared with 165 mAh g⁻¹ for the wet-milled electrode. During rate-capability testing, the dry-milled cathode maintained approximately 129 mAh g−1 at 10C, exceeding the 76 mAh g−1 obtained for the wet-milled sample. After 100 cycles at 1C/1C, the dry-milled electrode retained a discharge capacity of approximately 133 mAh g−1, compared with 73 mAh g−1 for the wet-milled counterpart, These findings demonstrate that dry ball milling provides higher initial and sustained absolute discharge capacities under the investigated conditions, highlighting the influence of precursor-mixing routes on the electrochemical performance of highly Ni-rich NCM cathodes prepared by solid-state synthesis.",
+      "authors": [
+        "Yola Bertilsya Hendri",
+        "Chun-Chen Yang",
+        "Amun Amri",
+        "Nur Chamidah",
+        "Yogi Yolanda",
+        "Desi Heltina",
+        "Lisa Legawati",
+        "Agung Prabowo"
+      ],
+      "published": "2026-12-26T00:00:00Z",
+      "updated": "2026-12-26T00:00:00Z",
+      "pdf_url": "",
+      "arxiv_url": "",
+      "doi": "10.37859/jst.v13i2.13034",
+      "primary_category": "Jurnal Surya Teknika",
+      "journal": "Jurnal Surya Teknika",
+      "url": "https://doi.org/10.37859/jst.v13i2.13034",
+      "source": "openalex",
+      "category": "离子插层",
+      "fetch_date": "2026-12-27",
+      "ai_summary": ""
+    },
+    {
+      "id": "openalex_W7254685409",
+      "title": "Interconnected Cathode–Anode Redox Chemistry Accelerates Cathode Degradation in Aqueous Zinc Batteries",
+      "summary": "Vanadium dissolution is a major challenge limiting the cycling stability of vanadium oxide-based aqueous zinc-ion batteries (AZIBs). Once released, dissolved vanadium species can migrate to the Zn anode and participate in interelectrode reactions. However, whether direct Zn-V reactions alter the shared electrolyte chemistry and, in turn, contribute to further cathode degradation remains unclear. Here, we investigate this overlooked degradation pathway in Zn‖V2O5·nH2O (VOH) cells by restricting the access of dissolved vanadium species to Zn using a Nafion interlayer. Interfacial analyses reveal that cathode-derived vanadium accumulates at the Zn surface in reduced oxidation states, particularly during prolonged low-rate cycling, indicating direct chemical interactions between dissolved vanadium species and Zn. Restricting vanadium access to Zn with a Nafion interlayer better preserves crystalline VOH and increases capacity retention from 34.9% to 78.3% after 100 cycles at 0.2 A g-1. These findings suggest that metallic Zn acts as a chemical sink for dissolved vanadium species, promoting their reduction and proton consumption, which may shift the dissolution equilibrium toward further cathode dissolution. This work highlights the chemical fate of dissolved active materials at the counter electrode as an important factor in cathode stability.",
+      "authors": [
+        "Kiyeon Sim",
+        "Seung Joon Yoo",
+        "JunHwa Kwon",
+        "Jaehyeon Park",
+        "Subin Kim",
+        "Enyuan Hu",
+        "Seungmin Lee",
+        "KwangSup Eom"
+      ],
+      "published": "2026-12-25T00:00:00Z",
+      "updated": "2026-12-25T00:00:00Z",
+      "pdf_url": "",
+      "arxiv_url": "",
+      "doi": "10.1002/advs.79414",
+      "primary_category": "Advanced Science",
+      "journal": "Advanced Science",
+      "url": "https://doi.org/10.1002/advs.79414",
+      "source": "openalex",
+      "category": "离子插层",
+      "fetch_date": "2026-12-27",
+      "ai_summary": ""
+    },
     {
       "id": "openalex_W7254189622",
       "title": "Interfacial impedance evolution of a cycled NMC lithium-ion cell resolved by limited-window electrochemical impedance spectroscopy",
@@ -12025,48 +12079,6 @@
       "updated": "2026-11-20T15:39:15Z",
       "pdf_url": "https://arxiv.org/pdf/2611.27747v1",
       "arxiv_url": "http://arxiv.org/abs/2611.27747v1",
-      "doi": "",
-      "primary_category": "cond-mat.mtrl-sci",
-      "source": "arxiv",
-      "category": "二维材料热导",
-      "fetch_date": "2026-11-23",
-      "ai_summary": ""
-    },
-    {
-      "id": "2611.27391v1",
-      "title": "Pure Orbitronics: Hall Responses and Torques by Orbital Exchange in Spinless Transition-Metal Dichalcogenides",
-      "summary": "Recent studies have identified orbital exchange fields as a novel mechanism for controlling electronic and magnetic phenomena through the orbital degree of freedom. In contrast to conventional spin exchange fields, orbital exchange fields couple directly to orbital angular momentum and can emerge from purely orbital interactions or dynamically through couplings to chiral excitations such as phonons and magnons. Motivated by these developments, we investigate the transport and torque responses generated by orbital exchange fields in two-dimensional materials. Using monolayer H-phase MoS$_2$ as a prototypical transition-metal dichalcogenide, we introduce a Zeeman-like orbital exchange field that breaks time-reversal symmetry in orbital space while leaving the spin degree of freedom inactive. We demonstrate that this perturbation induces a sizable intrinsic anomalous Hall conductivity even in the absence of spin magnetism and spin--orbit coupling driven mechanisms. Simultaneously, the orbital Hall response remains robust in the weak-field regime and undergoes substantial reconstruction at larger exchange strengths due to pronounced band modifications. In addition, we show that currents can generate sizable current-induced orbital torques on the orbital magnetization. Our results establish orbital exchange fields as an effective route toward Hall transport and nonequilibrium torque phenomena driven purely by orbital physics, opening new perspectives for orbitronics and orbitally engineered quantum functionalities.",
-      "authors": [
-        "Mahmoud Zeer",
-        "Dongwook Go",
-        "Yuriy Mokrousov"
-      ],
-      "published": "2026-11-20T09:57:38Z",
-      "updated": "2026-11-20T09:57:38Z",
-      "pdf_url": "https://arxiv.org/pdf/2611.27391v1",
-      "arxiv_url": "http://arxiv.org/abs/2611.27391v1",
-      "doi": "",
-      "primary_category": "cond-mat.mes-hall",
-      "source": "arxiv",
-      "category": "二维材料热导",
-      "fetch_date": "2026-11-23",
-      "ai_summary": ""
-    },
-    {
-      "id": "2611.27384v1",
-      "title": "Frustration-Stabilized Hexamerons and Their Topological Magnons in Janus MXene",
-      "summary": "Frustrated magnets on triangular lattices favour noncollinear order, and when inversion symmetry is broken they can host localized topological textures on top of that order. Here we show that the Janus MXene MnHf2C2FI is such a system. Combining first-principles calculations with atomistic spin simulations, we find that magnetism is confined to the Mn layer, where a strong antiferromagnetic nearest-neighbor exchange together with a sizable Dzyaloshinskii-Moriya interaction stabilizes a frustrated 120 Neel ground state. On top of this ground state we identify a metastable hexameron: a composite of six merons and antimerons, one vortex-antivortex pair on each of the three sublattices, whose sublattice-resolved topological charges compensate. Linear spin-wave theory confirms that the hexameron is a local energy minimum, and its noncoplanar cores act as potential wells that bind discrete in-gap magnon modes below the bulk continuum. In a periodic hexameron array the magnon bands carry nonzero Chern numbers, and the resulting Berry curvature produces a magnon thermal Hall response whose sign depends on which of the two time-reversal partners of the hexameron is realized. Our results establish Janus MXenes as a two-dimensional platform in which frustration, broken inversion symmetry, and spin-orbit coupling combine to produce metastable antiferromagnetic solitons with distinct spectroscopic and transport fingerprints.",
-      "authors": [
-        "C. B. Subba",
-        "Z. Pachuau",
-        "Samy Brahimi",
-        "Samir Lounis",
-        "D. P. Rai"
-      ],
-      "published": "2026-11-20T09:48:03Z",
-      "updated": "2026-11-20T09:48:03Z",
-      "pdf_url": "https://arxiv.org/pdf/2611.27384v1",
-      "arxiv_url": "http://arxiv.org/abs/2611.27384v1",
       "doi": "",
       "primary_category": "cond-mat.mtrl-sci",
       "source": "arxiv",
